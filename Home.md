@@ -75,6 +75,7 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 # Configuration instructions
 
 Once registered (Manage Extension with Server Manager), this extension process .SQL Db2Postgresql migration after analysis in Application unit.
+
 ![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.db2oraclemigration/master/ibmdb.png)
 
 * Save settings
@@ -106,7 +107,8 @@ None
 ## List of links between custom objects:
 None
 ## Sample graphical view in Enlighten:
-![](https://github.com/CAST-Extend/com.castsoftware.labs.db2Postgresqlmigration/blob/master/fetchCapture.PNG)
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.db2postgresql.migration/main/Properties.JPG)
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.db2postgresql.migration/main/Dashboard.JPG)
 
 ## List of quality rules 
 *  Built-in SQL Functions need to be refactored.
@@ -124,7 +126,7 @@ None
 
 # Limitations and potential enhancements
 Dependency : SQL Analyzer, & JEE Analyzer and AIP 8.3.3
-Limitation : Db2Postgresqlmigration will scan db2 *.sql ,*.java , *.properties file only as per parse definition Xml file.
+Limitation : Db2Postgresqlmigration will scan db2 *.sql ,*.java , *.properties, *.sh file only as per parse definition Xml file.
 
 Below Db2Postgresqlmigration file extension is for code reference and modernization support only.
 
