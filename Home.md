@@ -144,4 +144,4 @@ Below Db2Postgresqlmigration file extension is for code reference and modernizat
 Release by labs community.
 
 ## Version 1.0.1 Release Notes
-Cobol Technology is supported.
+Cobol Technology is supported: embedded SQL is analyzed by the extension.
