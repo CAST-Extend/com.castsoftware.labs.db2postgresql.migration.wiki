@@ -4,10 +4,10 @@ Welcome to the com.castsoftware.labs.db2postgresql.migration wiki!
 The extension is published under GNU LGPL v3 open source license
 
 # Introduction
-This extension adds support for **DB2** .sql , *.java , *.properties file, shell and perl scripts.
+This extension adds support for **DB2** .sql , *.java , *.properties file, shell, perl script and Cobol programs.
 It manages the following aspects:
 * Create property for the code line to address the modified specification of DB2 to Postgresql 
-* Application reference pattern  ***.sql** ,***.java** , ***.properties**, shell and perl files
+* Application reference pattern  ***.sql** ,***.java** , ***.properties**, shell and perl files, Cobol Programs
 * Reference pattern  pre-defined in  xml config  file  of the extension. 
 
 Support for Db2 ..**.sql files
@@ -18,6 +18,13 @@ Reference pattern pre-defined in  XML config file javafileSearch tag of the exte
  
 Support for ..**.properties, shell and perl files
 Reference pattern pre-defined in xml config file propertiesfileSearch tag of the extension. 
+  > Define the following in config 
+* 	RegexPattern (Default)
+* 	propertyname (pre-defined in the extension) 
+* 	Rulename(pre-defined in the extension) 
+
+Support for ..Cobol Programs
+Reference pattern pre-defined in xml config file cobSearcg tag of the extension. 
   > Define the following in config 
 * 	RegexPattern (Default)
 * 	propertyname (pre-defined in the extension) 
@@ -135,3 +142,6 @@ Below Db2Postgresqlmigration file extension is for code reference and modernizat
 
 ## Version 1.0.0 Release Notes
 Release by labs community.
+
+## Version 1.0.1 Release Notes
+Cobol Technology is supported.
