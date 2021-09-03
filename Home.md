@@ -133,7 +133,7 @@ None
 
 # Limitations and potential enhancements
 Dependency : SQL Analyzer, & JEE Analyzer and AIP 8.3.3
-Limitation : Db2Postgresqlmigration will scan db2 *.sql ,*.java , *.properties, *.sh file only as per parse definition Xml file.
+Limitation : Db2Postgresqlmigration will scan db2 *.sql ,*.java , *.properties, *.sh file, cobol source files only as per parse definition Xml file.
 
 Below Db2Postgresqlmigration file extension is for code reference and modernization support only.
 
