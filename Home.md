@@ -145,3 +145,6 @@ Release by labs community.
 
 ## Version 1.0.1 Release Notes
 Cobol Technology is supported: embedded SQL is analyzed by the extension.
+
+## Version 1.0.2 Release Notes
+Extension file number is changed.
