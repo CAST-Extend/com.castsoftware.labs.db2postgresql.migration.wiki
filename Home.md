@@ -148,3 +148,6 @@ Cobol Technology is supported: embedded SQL is analyzed by the extension.
 
 ## Version 1.0.2 Release Notes
 Extension file number is changed.
+
+## Version 1.0.3 Release Notes
+Changed Metamodel type
